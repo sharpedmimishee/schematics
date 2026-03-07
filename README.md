@@ -1,5 +1,6 @@
-# Schematics
-A new cell machine mod written in rust.
+# Cellactivate
+This is a new cell machine mod, and a successor of Schematics by the Schematics creator.  
+
 # Credits
 Please check the Licence if you want to use something in this repository.    
 - Source Code by thesharpcell(sharpedmimishee)  
